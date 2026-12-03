@@ -1,0 +1,99 @@
+/* Expanded Token Harbor settings under the connector card header. */
+.acth-connector-settings {
+	display: flex;
+	flex-direction: column;
+	gap: 0;
+	margin: 0;
+	padding: 0;
+}
+
+.acth-connector-settings__section {
+	display: flex;
+	flex-direction: column;
+	gap: 0;
+	margin: 0;
+	padding: 0;
+}
+
+.acth-connector-settings__section--model {
+	margin-top: 16px;
+	padding-top: 16px;
+	border-top: 1px solid #dcdcde;
+	gap: 12px;
+}
+
+.acth-connector-settings__intro {
+	display: flex;
+	flex-direction: column;
+	gap: 4px;
+	margin: 0;
+	padding: 0;
+}
+
+.acth-connector-settings__title {
+	margin: 0;
+	padding: 0;
+	font-size: 13px;
+	font-weight: 600;
+	line-height: 1.4;
+	color: #1e1e1e;
+}
+
+.acth-connector-settings__help {
+	margin: 0;
+	padding: 0;
+	font-size: 12px;
+	line-height: 1.5;
+	color: #757575;
+}
+
+.acth-connector-settings__field {
+	margin: 0;
+	padding: 0;
+}
+
+.acth-connector-settings__field .components-base-control {
+	margin-bottom: 0;
+}
+
+.acth-connector-settings__field .components-base-control__label,
+.acth-connector-settings__field .components-combobox-control__label {
+	display: inline-block;
+	margin-bottom: 8px;
+}
+
+.acth-connector-settings__field .components-base-control__help {
+	margin-top: 8px;
+	margin-bottom: 0;
+}
+
+.acth-connector-settings__actions {
+	display: flex;
+	flex-wrap: wrap;
+	align-items: center;
+	gap: 8px;
+	margin: 0;
+	padding: 0;
+}
+
+.acth-connector-settings__notice {
+	margin: 0;
+}
+
+/* Core DefaultConnectorSettings (VStack.connector-settings). */
+.acth-connector-settings .connector-settings {
+	gap: 12px;
+}
+
+.acth-connector-settings .connector-settings .components-base-control {
+	margin-bottom: 0;
+}
+
+.acth-connector-settings .connector-settings .components-base-control__label {
+	margin-bottom: 8px;
+}
+
+.acth-connector-settings .connector-settings .components-base-control__help {
+	margin-top: 8px;
+	margin-bottom: 0;
+}
